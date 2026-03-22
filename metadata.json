@@ -1,0 +1,7 @@
+{
+  "name": "Viky's Market - Tu Minimarket en Cusco",
+  "description": "Sitio web oficial de Viky's Market en Jr. Calca, Wanchaq, Cusco. Abarrotes, limpieza y snacks con atención presencial y delivery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
